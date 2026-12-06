@@ -1,0 +1,79 @@
+/* ALOPEX profile family — scoped to existing profile headers */
+.profile-family{--pf-ink:#f1eee7;--pf-meta:#c9b087;--pf-rule:#484034;--pf-bg:#0a0a09}
+.profile-family .family-portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;filter:none}
+.profile-family .family-portrait{margin:0;min-width:0;width:min(100%,306px);outline:1px solid var(--pf-rule);outline-offset:4px;justify-self:center}
+.profile-family .family-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr);gap:18px clamp(20px,6vw,76px);align-items:center}
+.profile-family .family-info{min-width:0}
+.profile-family .family-name{color:var(--pf-ink);font-size:clamp(38px,6vw,82px);line-height:1.16;letter-spacing:.025em;overflow-wrap:anywhere}
+.profile-family .family-kicker{color:var(--pf-meta);opacity:1}
+.profile-family .family-facts{border-top:1px solid var(--pf-rule);margin-top:24px}
+.profile-family .family-facts .data-row{grid-template-columns:100px minmax(0,1fr)}
+.profile-family .family-facts .data-label{opacity:1;color:#c2bcb1;letter-spacing:.1em}
+.profile-family .family-more{margin-top:38px;border-top:1px solid var(--pf-rule);padding-top:18px}
+.profile-family .family-more .skills,.profile-family .family-more .social{margin-top:0;margin-bottom:24px}
+.profile-family .family-more .section-label{color:var(--pf-meta);opacity:1;font:11px/1.5 sans-serif;letter-spacing:.18em;margin-bottom:10px}
+.profile-family .family-more .skills p:not(.section-label){font-size:16px;line-height:1.9}
+.profile-family .family-more .social a{margin-bottom:9px}
+.profile-family .family-facts .line{display:none}
+.profile-family .family-facts .data-value{letter-spacing:.035em}
+.family-mimi.family-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.83fr)}
+.family-mimi .family-portrait{grid-column:2;grid-row:1}
+.family-mimi .family-info{grid-column:1;grid-row:1}
+.family-mimi .family-name .name-jp{font-size:clamp(21px,3vw,36px);margin-top:6px}
+.family-mimi .family-name{font-size:clamp(39px,6vw,82px)}
+.family-mimi .family-facts div{grid-template-columns:100px minmax(0,1fr);gap:8px}
+.family-director .personal-facts{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.58fr)!important;align-items:center!important;gap:22px clamp(18px,5vw,64px)!important;border-top:1px solid #6d624c!important;background:transparent!important;padding:22px 0 0!important}
+.family-director .personal-facts .profile-label{grid-area:1/1/2/-1!important;text-align:left!important;color:#dabf92!important;margin:0!important}
+.family-director .personal-facts .portrait-copy{display:contents!important}
+.family-director .personal-facts .family-info{grid-area:2/1!important}
+.family-director .personal-facts .director-portrait{grid-area:2/2!important;margin:0!important;padding:0!important;height:auto!important;width:min(100%,272px)!important;max-width:272px!important;justify-self:end!important;background:none!important;box-shadow:none!important;outline:1px solid #847257;outline-offset:4px}
+.family-director .personal-facts .director-portrait img{width:100%!important;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;filter:none!important}
+.family-director .personal-facts .family-info :is(.editorial-headline,.director-name-ja,.role,.editorial-sub){text-align:left!important;margin-left:0!important;margin-right:0!important;overflow-wrap:anywhere}
+.family-director .personal-facts .editorial-headline{font-size:clamp(38px,5vw,62px)!important;margin-top:0!important;margin-bottom:10px!important}
+.family-director .personal-facts .editorial-sub{margin-bottom:0!important}
+.family-director .personal-facts .family-info .role{line-height:1.55!important}
+.family-director .personal-facts .facts-strip{grid-area:3/1/4/-1!important;width:100%!important;max-width:none!important;padding:10px 0!important;margin:0!important;border-color:#6d624c!important}
+.alopex-artist-sheet .av-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.74fr);min-height:0;align-items:center;padding:clamp(26px,5vw,70px) clamp(20px,7vw,100px);gap:clamp(18px,4vw,64px);background:#0a0a09}
+.alopex-artist-sheet .av-title-area{grid-area:1/1;padding:0;min-height:0;background:none;overflow:visible}
+.alopex-artist-sheet .av-title-area:after{display:none}
+.alopex-artist-sheet .av-picture{grid-area:1/2;width:min(100%,306px);justify-self:center;height:auto;min-height:0;aspect-ratio:auto;outline:1px solid #484034;outline-offset:4px;background:none}
+.alopex-artist-sheet .av-picture img{display:block;position:static;width:100%;height:auto;max-height:460px;object-fit:contain;filter:none}
+.alopex-artist-sheet .av-picture:after{display:none}
+.alopex-artist-sheet .av-picture-caption{display:none}
+.alopex-artist-sheet .av-photo-number{position:static;padding:6px 0;color:#c0b3a0;font-size:8px;text-align:center}
+.alopex-artist-sheet .av-metal{font-weight:400;line-height:1.2;letter-spacing:.025em;background:none;color:#f1eee7;-webkit-text-fill-color:currentColor;text-shadow:none;overflow-wrap:anywhere}
+.alopex-artist-sheet .av-eyebrow,.alopex-artist-sheet .av-role{color:#d0b387}
+.alopex-artist-sheet .av-line{background:#6d5e49}
+@media(max-width:750px){
+.profile-family .family-grid{grid-template-columns:minmax(0,1fr) minmax(95px,39%);gap:16px clamp(10px,4vw,24px)}
+.profile-family .family-grid .family-info,.family-mimi .family-info{display:contents}
+.profile-family .family-intro{grid-area:1/1}
+.profile-family .family-portrait{grid-area:1/2;width:min(100%,148px);justify-self:end}
+.profile-family .family-name{font-size:clamp(22px,7.1vw,36px)}
+.profile-family .name-en{font-size:9px;letter-spacing:.13em;line-height:1.5}
+.profile-family .family-kicker{margin-top:11px;line-height:1.45;font-size:9px;letter-spacing:.11em}
+.profile-family .family-facts{grid-area:2/1/3/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin:0}
+.profile-family .family-facts .data-row,.family-mimi .family-facts div{grid-template-columns:49px minmax(0,1fr);gap:4px;padding:8px 0;align-items:center}
+.profile-family .family-facts .data-label,.family-mimi .family-facts dt{font-size:8px;letter-spacing:.09em}
+.profile-family .family-facts .data-value,.family-mimi .family-facts dd{font-size:11px}
+.profile-family.family-mimi .family-facts div:last-child{grid-column:1/-1;grid-template-columns:76px minmax(0,1fr)}
+.family-mimi .family-social{grid-area:3/1/4/-1}
+.family-mimi .family-name{font-size:clamp(33px,10vw,50px)}
+.family-director .personal-facts{grid-template-columns:minmax(0,1fr) minmax(96px,37%)!important;gap:14px!important;margin-top:32px!important}
+.family-director .personal-facts .editorial-headline{font-size:clamp(26px,7vw,41px)!important}
+.family-director .personal-facts .director-portrait{width:min(100%,152px)!important}
+.family-director .personal-facts .facts-strip{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.family-director .personal-facts .facts-strip .fact{padding:9px 3px!important;gap:5px!important}
+.alopex-artist-sheet .av-hero{grid-template-columns:minmax(0,1fr) minmax(93px,39%);gap:14px;padding:22px 17px}
+.alopex-artist-sheet .av-picture{width:min(100%,147px);justify-self:end}
+.alopex-artist-sheet .av-picture img{max-height:260px}
+.alopex-artist-sheet .av-metal{font-size:clamp(20px,6.2vw,33px)}
+.alopex-artist-sheet .av-art,.alopex-artist-sheet .av-roman,.alopex-artist-sheet .av-role,.alopex-artist-sheet .av-tagline,.alopex-artist-sheet .av-explore{font-size:9px;letter-spacing:.05em;line-height:1.45;margin:6px 0;min-height:0}
+.alopex-artist-sheet .av-line{margin:8px 0}
+.alopex-artist-sheet .av-explore{padding:6px 7px}
+}
+@media(max-width:750px){
+.family-mimi.family-grid{grid-template-columns:minmax(0,1fr) minmax(95px,39%);gap:16px clamp(10px,4vw,24px)}
+.family-mimi .family-intro{min-width:0}
+}
+.family-director .personal-facts .director-portrait{align-self:center!important}
