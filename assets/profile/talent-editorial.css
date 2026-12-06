@@ -1,0 +1,65 @@
+/* Talent editorial treatment, based on the existing Mimi profile.
+   Scoped to public talent profile documents and the roster detail screens. */
+:where(body.mimi-profile,.alopex-artist-sheet){
+ --te-black:#080808;--te-ink:#fff;--te-muted:rgba(255,255,255,.70);--te-line:rgba(255,255,255,.18);
+ --te-serif:"Yu Mincho","Hiragino Mincho ProN",Georgia,serif;
+ --te-gutter:clamp(18px,6vw,90px)
+}
+body.mimi-profile{background:var(--te-black);color:var(--te-ink)}
+body.mimi-profile .profile .profile-number,
+body.mimi-profile .profile .role,
+body.mimi-profile .profile .feature-kicker,
+body.mimi-profile .profile .feature-kicker span,
+body.mimi-profile .profile .details-head p,
+body.mimi-profile .profile .credit-year,
+body.mimi-profile .profile .family-more .section-label,
+body.mimi-profile .profile .profile-contact span{color:var(--te-muted)}
+body.mimi-profile .profile :is(.name-jp,.family-name){font-family:var(--te-serif);color:var(--te-ink)}
+body.mimi-profile .profile :is(.profile-photo,.family-portrait){outline:0;background:var(--te-black)}
+body.mimi-profile .profile :is(.line,.profile-contact,.family-facts,.family-more,.feature,.intro-data){border-color:var(--te-line)}
+body.mimi-profile .profile .line{background:var(--te-line)}
+body.mimi-profile .profile .data-row{border-color:var(--te-line)}
+body.mimi-profile .profile .data-label{color:var(--te-muted);opacity:1}
+body.mimi-profile .profile .details{margin-top:clamp(38px,6vw,72px)}
+body.mimi-profile .profile .details-head h2{font-family:var(--te-serif);font-weight:400;color:var(--te-ink)}
+body.mimi-profile .profile .details-grid{grid-template-columns:minmax(0,1fr)}
+body.mimi-profile .profile .feature{padding:clamp(17px,3vw,34px) 0}
+body.mimi-profile .profile .feature h2{font-family:var(--te-serif);font-size:clamp(19px,2.4vw,29px);font-weight:400;letter-spacing:.04em;color:var(--te-ink)}
+body.mimi-profile .profile .feature p,
+body.mimi-profile .profile .family-more .skills p:not(.section-label){max-width:44em;color:var(--te-ink);font-size:15px;line-height:1.95;letter-spacing:normal}
+body.mimi-profile .profile .terms li{border-color:var(--te-line);color:var(--te-ink)}
+body.mimi-profile .profile :is(.kf-credits-2026,.kf-credits-year strong){color:var(--te-ink)}
+body.mimi-profile .profile .kf-credits-2026 li{border-color:var(--te-line)}
+body.mimi-profile .profile a:focus-visible,.alopex-artist-sheet a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+body.mimi-profile .portfolio{width:min(88%,1080px);margin-inline:auto;padding:clamp(42px,7vw,88px) 0;border-top:1px solid var(--te-line)}
+body.mimi-profile .portfolio h2{font-family:var(--te-serif);font-weight:400;font-size:clamp(1.7rem,4vw,2.75rem);letter-spacing:.08em}
+body.mimi-profile .portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:850px}
+body.mimi-profile .portfolio-grid img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain}
+.alopex-artist-sheet :is(.av-head,.av-hero,.av-strip,.av-bio.av-bio-basics-first,.av-works,.av-switch,.av-disclaimer){background:var(--te-black);color:var(--te-ink)}
+.alopex-artist-sheet .av-head{border-color:var(--te-line)}
+.alopex-artist-sheet .av-hero{padding-inline:var(--te-gutter)}
+.alopex-artist-sheet .av-metal{font-family:var(--te-serif);font-weight:400;color:var(--te-ink)}
+.alopex-artist-sheet .av-picture{outline:0;background:var(--te-black)}
+.alopex-artist-sheet :is(.av-role,.av-eyebrow,.av-roman,.av-tagline,.av-photo-number,.av-strip span,.av-head span){color:var(--te-muted)}
+.alopex-artist-sheet .av-line{background:var(--te-line)}
+.alopex-artist-sheet .av-bio.av-bio-basics-first{padding-inline:var(--te-gutter);border-top:1px solid var(--te-line)}
+.alopex-artist-sheet .av-bio-basics-first .av-basic-heading{font-family:var(--te-serif);color:var(--te-ink)}
+.alopex-artist-sheet .av-bio-basics-first .av-facts{margin-top:14px;grid-template-columns:minmax(0,1fr);max-width:850px;border-top:1px solid var(--te-line)}
+.alopex-artist-sheet .av-bio-basics-first .av-row{display:grid;grid-template-columns:minmax(90px,1fr) minmax(0,2fr);gap:12px;border-top:0;border-bottom:1px solid var(--te-line);padding:9px 0;line-height:1.7}
+.alopex-artist-sheet .av-bio-basics-first .av-row span{min-width:0;color:var(--te-muted);font-size:12px;letter-spacing:.08em}
+.alopex-artist-sheet .av-bio-basics-first .av-row strong{text-align:left;color:var(--te-ink);font-size:14px}
+.alopex-artist-sheet .av-bio-basics-first .av-bio-intro{margin-top:0;padding-top:clamp(24px,4vw,43px)}
+.alopex-artist-sheet .av-bio-basics-first .av-bio-intro h2{font-family:var(--te-serif);color:var(--te-ink)}
+.alopex-artist-sheet :is(.av-bio-intro p,.av-section-label,.av-section-text){color:var(--te-muted)}
+.alopex-artist-sheet .av-works{border-color:var(--te-line);padding:clamp(32px,6vw,76px) var(--te-gutter)}
+.alopex-artist-sheet .av-section-title{color:var(--te-ink);font-family:var(--te-serif);font-weight:400;letter-spacing:.05em}
+.alopex-artist-sheet .av-works-tile{background:transparent;border:1px solid var(--te-line);border-top:2px solid var(--te-ink);box-shadow:none}
+.alopex-artist-sheet .av-works-tile :is(strong,em,small){color:var(--te-ink)}
+.alopex-artist-sheet .av-portrait-grid{max-width:850px}
+#alopex-artist-01 .kf-profile-updates{padding-inline:var(--te-gutter);border-top:1px solid var(--te-line);background:var(--te-black)}
+#alopex-artist-01 .kf-profile-updates h2,#alopex-artist-01 .kf-profile-updates h3{font-family:var(--te-serif);font-weight:400;color:var(--te-ink)}
+#alopex-artist-01 .kf-profile-grid{grid-template-columns:minmax(0,1fr);max-width:850px}
+#alopex-artist-01 .kf-profile-grid article{border-color:var(--te-line);padding:18px 0}
+#alopex-artist-01 .kf-profile-grid p{font-size:15px;color:var(--te-ink);line-height:1.95;max-width:44em}
+#alopex-artist-01 :is(.kf-credits-2026,.kf-credits-year strong){color:var(--te-ink)}
+#alopex-artist-01 .kf-credits-2026 li{border-color:var(--te-line)}
