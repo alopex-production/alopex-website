@@ -284,6 +284,78 @@ footer {
   opacity: 0.6;
 }
 .profile-photo img, .portfolio-grid img { height: auto; aspect-ratio: auto; object-fit: contain; }
+
+/* Profile polish: this page only */
+.profile-polished{--ink:#f1eee7;--muted:#bfbab0;--warm:#d0b78a;padding-top:55px;padding-bottom:82px}
+.profile-polished .profile-number{color:var(--warm);opacity:1;margin-bottom:28px;letter-spacing:.22em}
+.profile-polished .profile-grid{grid-template-columns:1fr .88fr;gap:8%;align-items:center}
+.profile-polished .profile-info,.profile-polished .profile-photo{min-width:0}
+.profile-polished .profile-photo{outline:1px solid rgba(223,202,167,.2);outline-offset:4px}
+.profile-polished .name-jp{font-size:clamp(42px,6.2vw,88px);letter-spacing:.055em;color:var(--ink)}
+.profile-polished .name-en{color:var(--muted);opacity:1;letter-spacing:.25em}
+.profile-polished .role{color:var(--warm);margin-top:26px;letter-spacing:.2em}
+.profile-polished .line{margin:30px 0 10px;background:#474237}
+.profile-polished .data-row{grid-template-columns:minmax(82px,32%) 1fr;padding:10px 0}
+.profile-polished .data-label{font-size:10px;letter-spacing:.13em;color:var(--muted);opacity:1}
+.profile-polished .data-value{color:var(--ink)}
+.profile-polished .details{margin-top:clamp(54px,8vw,104px)}
+.profile-polished .details-head p{color:var(--warm);font-size:10px;letter-spacing:.24em;margin-bottom:9px}
+.profile-polished .details-head h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-weight:400;color:var(--ink);font-size:clamp(28px,3vw,42px);letter-spacing:.065em;padding-bottom:20px}
+.profile-polished .details-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,5vw,58px)}
+.profile-polished .feature{border-top:1px solid #494237;padding:21px 0 28px;min-width:0}
+.profile-polished .feature-kicker{font-size:10px;letter-spacing:.14em;color:var(--warm);display:flex;gap:12px;align-items:center}
+.profile-polished .feature-kicker span{color:var(--muted);font-size:9px;letter-spacing:.15em}
+.profile-polished .feature h2{color:var(--ink);font-size:18px;font-weight:600;letter-spacing:.04em;line-height:1.55;margin:9px 0 12px}
+.profile-polished .feature p{color:var(--muted);font-size:14px;line-height:1.95;letter-spacing:.025em}
+.profile-polished .terms{display:flex;gap:6px;flex-wrap:wrap;list-style:none;margin:0 0 10px}
+.profile-polished .terms li{border:1px solid #423a30;padding:4px 8px;color:var(--ink);font-size:12px;line-height:1.55}
+.profile-polished .credit-year{color:var(--warm);font-size:11px;letter-spacing:.14em;margin-bottom:5px}
+.profile-polished .credit-work{color:var(--ink);font-size:16px;margin-bottom:4px}
+.profile-polished .profile-contact{border-top:1px solid #494237;padding-top:16px;display:flex;align-items:center;gap:17px}
+.profile-polished .profile-contact span{font-size:9px;color:var(--warm);letter-spacing:.14em}
+.profile-polished .profile-contact a{color:var(--ink);font-size:13px;text-decoration:none;text-underline-offset:4px}
+.profile-polished .profile-contact a:hover{text-decoration:underline}
+@media(max-width:750px){
+.profile-polished{padding-top:24px;padding-bottom:46px}
+.profile-polished .profile-number{margin-bottom:18px}
+.profile-polished .profile-grid{grid-template-columns:minmax(0,1fr);gap:22px}
+.profile-polished .profile-info{display:contents}
+.profile-polished .intro-name{grid-row:1}
+.profile-polished .profile-photo{grid-row:2;width:min(100%,360px);justify-self:center}
+.profile-polished .intro-data{grid-row:3}
+.profile-polished .name-jp{font-size:clamp(34px,10vw,53px)}
+.profile-polished .name-en{margin-top:8px}
+.profile-polished .role{margin-top:12px}
+.profile-polished .line{margin:0 0 4px}
+.profile-polished .details-grid{grid-template-columns:minmax(0,1fr)}
+.profile-polished .feature{padding-top:15px;padding-bottom:21px}
+.profile-polished .details{margin-top:44px}
+}
+
+/* Compact main portrait; keep the full source image */
+.profile-polished .profile-photo{width:min(100%,348px);justify-self:center}
+@media(max-width:750px){
+.profile-polished .profile-photo{width:min(74%,236px)}
+}
+
+/* Compact editorial header */
+.profile-polished .profile-photo{width:min(100%,306px)}
+@media(max-width:750px){
+.profile-polished{padding-top:20px}
+.profile-polished .profile-number{margin-bottom:16px}
+.profile-polished .profile-grid{grid-template-columns:minmax(0,1fr) minmax(100px,39%);gap:18px clamp(12px,4vw,24px);align-items:center}
+.profile-polished .intro-name{grid-area:1/1;padding:0}
+.profile-polished .profile-photo{grid-area:1/2;width:min(100%,148px);justify-self:end}
+.profile-polished .name-jp{font-size:clamp(26px,8.5vw,40px);white-space:nowrap;letter-spacing:.025em}
+.profile-polished .name-en{font-size:9px;line-height:1.7;letter-spacing:.14em;overflow-wrap:normal}
+.profile-polished .role{font-size:9px;line-height:1.6;margin-top:12px;letter-spacing:.13em}
+.profile-polished .intro-data{grid-area:2/1/3/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:15px;border-top:1px solid #494237}
+.profile-polished .intro-data .line{display:none}
+.profile-polished .data-row{grid-template-columns:50px minmax(0,1fr);align-items:center;padding:8px 0}
+.profile-polished .data-label{font-size:9px}
+.profile-polished .data-value{font-size:12px;letter-spacing:.025em}
+.profile-polished .details{margin-top:32px}
+}
 </style>
 </head>
 
@@ -299,19 +371,22 @@ footer {
     </a>
 </header>
 
-<main class="profile">
+<main class="profile profile-polished">
 
     <p class="profile-number">01 / ACTOR</p>
 
     <div class="profile-grid">
 
         <div class="profile-info">
+            <div class="intro-name">
 
             <h1 class="name-jp">藤縄 耕平</h1>
             <p class="name-en">KOHEI FUJINAWA</p>
 
             <p class="role">ACTOR / TALENT</p>
 
+            </div>
+            <div class="intro-data">
             <div class="line"></div>
 
             <div class="data-row">
@@ -334,22 +409,6 @@ footer {
                 <span class="data-value">O</span>
             </div>
 
-            <div class="skills">
-                <p class="section-label">SKILLS / INTERESTS</p>
-
-                <p>
-                    料理 / 写真 / 絵 / 歌唱 / サイクリング<br>
-                    水泳 / 口で管楽器系の音を出す
-                </p>
-            </div>
-
-            <div class="social">
-                <p class="section-label">INSTAGRAM</p>
-            <a href="https://www.instagram.com/k_f__st0626?stkn=MWs2NmZwdmw0dngybw=="
-   target="_blank"
-   rel="noopener noreferrer">
-  @k_f__st0626 ↗
-</a>         
             </div>
 
         </div>
@@ -360,6 +419,14 @@ footer {
 
     </div>
 
+<div class="details" aria-labelledby="profile-details-title">
+<div class="details-head"><p>ACTOR PROFILE</p><h2 id="profile-details-title">プロフィール</h2></div>
+<div class="details-grid">
+<section class="feature" aria-labelledby="feature-01"><div class="feature-kicker" aria-hidden="true">01 <span>SKILLS</span></div><h2 id="feature-01">特技・得意分野</h2><ul class="terms"><li>創作料理</li><li>水泳</li><li>写真</li><li>絵</li><li>歌唱</li><li>サイクリング</li><li>口で管楽器系の音を出す</li></ul><p>人の感情や価値観に寄り添うこと</p></section><section class="feature" aria-labelledby="feature-02"><div class="feature-kicker" aria-hidden="true">02 <span>STRENGTHS</span></div><h2 id="feature-02">俳優としての強み</h2><p>体現力、柔軟性、説得力を強みとし、さまざまな役柄に自然に溶け込み、作品世界の中で人物として生きることを大切にしている。</p></section><section class="feature" aria-labelledby="feature-03"><div class="feature-kicker" aria-hidden="true">03 <span>NEXT</span></div><h2 id="feature-03">今後挑戦したい活動・役柄</h2><ul class="terms"><li>映画・ドラマなどの映像作品</li><li>モデル活動</li><li>音楽分野</li></ul><p>社会でまだ十分に知られていない特性を持つ人物の役柄にも挑戦し、多様な人々の生き方や価値観を表現していきたいと考えている。</p></section><section class="feature" aria-labelledby="feature-04"><div class="feature-kicker" aria-hidden="true">04 <span>SELECTED CREDIT</span></div><h2 id="feature-04">主な出演歴</h2><div class="credit-year">2017</div><div class="credit-work">舞台『春のめざめ』</div><p>主演・メルヒオール役<br>演出：松井周</p></section></div><div class="profile-contact"><span>INSTAGRAM</span><a href="https://www.instagram.com/k_f__st0626?stkn=MWs2NmZwdmw0dngybw=="
+   target="_blank"
+   rel="noopener noreferrer">
+  @k_f__st0626 ↗
+</a></div></div>
 </main>
 <section class="portfolio">
 
