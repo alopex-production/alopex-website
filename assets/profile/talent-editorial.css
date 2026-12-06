@@ -63,3 +63,43 @@ body.mimi-profile .portfolio-grid img{width:100%;height:auto;aspect-ratio:auto;o
 #alopex-artist-01 .kf-profile-grid p{font-size:15px;color:var(--te-ink);line-height:1.95;max-width:44em}
 #alopex-artist-01 :is(.kf-credits-2026,.kf-credits-year strong){color:var(--te-ink)}
 #alopex-artist-01 .kf-credits-2026 li{border-color:var(--te-line)}
+
+/* Match the reference page's profile opening, not just its colors. */
+.alopex-artist-sheet .av-head.av-mimi-head{width:100%;height:auto;min-height:70px;padding:14px 6%;border:0;background:#080808}
+.alopex-artist-sheet .av-mimi-logo img{display:block;width:100px;height:auto}
+.alopex-artist-sheet .av-mimi-head .av-return{background:none;border:0;box-shadow:none;padding:6px 0;color:#e4e4e4;min-height:0;font-size:clamp(10px,1.2vw,13px);font-weight:400;letter-spacing:.12em;text-decoration:none}
+.alopex-artist-sheet .av-mimi-head .av-return:hover{text-decoration:underline}
+.alopex-artist-sheet:has(.av-mimi-head) .av-hero{width:min(88%,1080px);margin:0 auto;padding:clamp(32px,6vw,84px) 0;gap:clamp(28px,7vw,96px);grid-template-columns:minmax(0,1fr) minmax(0,.85fr)}
+.alopex-artist-sheet:has(.av-mimi-head) .av-title-area{display:block}
+.alopex-artist-sheet .av-mimi-identity .av-eyebrow{margin:0 0 9px;color:rgba(255,255,255,.68);font-size:14px;letter-spacing:.19em}
+.alopex-artist-sheet .av-mimi-identity .av-metal{margin:0 0 10px;color:#f1eee7;font-weight:400;font-size:clamp(31px,5.9vw,76px);line-height:1.12}
+.alopex-artist-sheet .av-mimi-identity .av-roman{margin:0 0 12px;color:rgba(255,255,255,.70);font-size:13px;letter-spacing:.16em}
+.alopex-artist-sheet .av-mimi-identity .av-role{margin:0;color:#d0b78a;font-size:15px;line-height:1.6;letter-spacing:.04em}
+.alopex-artist-sheet:has(.av-mimi-head) .av-picture{width:min(100%,306px);outline:1px solid rgba(208,183,138,.35);outline-offset:4px}
+.alopex-artist-sheet:has(.av-mimi-head) .av-picture img{height:auto;max-height:none}
+.alopex-artist-sheet:has(.av-mimi-head) .av-picture :is(.av-photo-number,.av-picture-caption){display:none}
+.alopex-artist-sheet:has(.av-mimi-head) .av-bio.av-bio-basics-first{width:min(88%,1080px);margin:0 auto;padding:clamp(25px,5vw,66px) 0}
+.alopex-artist-sheet:has(.av-mimi-head) .av-bio-intro{padding:0}
+.alopex-artist-sheet:has(.av-mimi-head) .av-bio-intro .av-art{font-size:18px;margin:0 0 8px}
+.alopex-artist-sheet:has(.av-mimi-head) .av-bio-intro .av-tagline{margin:0 0 12px}
+.alopex-artist-sheet .av-title-area .av-facts{display:grid;grid-template-columns:minmax(0,1fr);margin-top:22px;border-top:1px solid rgba(255,255,255,.18)}
+.alopex-artist-sheet .av-title-area .av-facts .av-row{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,3.4fr);gap:12px;align-items:baseline;border-top:0;border-bottom:1px solid rgba(255,255,255,.18);padding:8px 0;line-height:1.65}
+.alopex-artist-sheet .av-title-area .av-facts .av-row span{min-width:0;color:rgba(255,255,255,.68);font-size:13px;letter-spacing:.04em}
+.alopex-artist-sheet .av-title-area .av-facts .av-row strong{min-width:0;font-size:14px;text-align:left;color:#fff;overflow-wrap:anywhere}
+.alopex-artist-sheet .av-mimi-sr,.alopex-artist-sheet .av-title-area .av-basic-heading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body.mimi-profile .profile :is(.profile-photo,.family-portrait){outline:1px solid rgba(208,183,138,.35);outline-offset:4px}
+body.mimi-profile .profile .role{color:#d0b78a}
+@media(max-width:750px){
+ .alopex-artist-sheet:has(.av-mimi-head) .av-hero{grid-template-columns:minmax(0,1fr) minmax(95px,39%);gap:16px clamp(10px,4vw,24px);padding:24px 0 34px}
+ .alopex-artist-sheet:has(.av-mimi-head) .av-title-area{display:contents}
+ .alopex-artist-sheet .av-mimi-identity{grid-area:1/1}
+ .alopex-artist-sheet .av-mimi-identity .av-metal{font-size:clamp(23px,7.4vw,36px)}
+ .alopex-artist-sheet .av-mimi-identity .av-roman{font-size:9px;margin-bottom:9px;letter-spacing:.11em}
+ .alopex-artist-sheet .av-mimi-identity .av-eyebrow,.alopex-artist-sheet .av-mimi-identity .av-role{font-size:10px}
+ .alopex-artist-sheet:has(.av-mimi-head) .av-picture{grid-area:1/2;width:min(100%,148px);justify-self:end}
+ .alopex-artist-sheet .av-title-area .av-facts{grid-area:2/1/3/-1;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin-top:0}
+ .alopex-artist-sheet .av-title-area .av-facts .av-row{grid-template-columns:minmax(46px,.9fr) minmax(0,1.35fr);gap:5px;padding:8px 0}
+ .alopex-artist-sheet .av-title-area .av-facts .av-row:nth-child(n+5){grid-column:1/-1;grid-template-columns:minmax(91px,.7fr) minmax(0,2fr)}
+ .alopex-artist-sheet .av-title-area .av-facts .av-row span{font-size:9px}
+ .alopex-artist-sheet .av-title-area .av-facts .av-row strong{font-size:11px}
+}
