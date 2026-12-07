@@ -1,0 +1,15 @@
+/* Scope to the Fujimura profile additions. */
+.miku-block{color:#efede8;padding:clamp(24px,4vw,46px) 0 0;margin:clamp(30px,5vw,62px) 0 0;border-top:1px solid #373530}
+#alopex-artist-02 .miku-block{padding:clamp(28px,4vw,55px) clamp(18px,7vw,100px);margin:0}
+.miku-block>h2{font-size:clamp(1.5rem,3.3vw,2.25rem);font-weight:400;line-height:1.4;margin:0 0 1.1rem}
+.miku-prose{max-width:44rem}
+.miku-prose p,#alopex-artist-02 .miku-prose p,.miku-block p{font-size:clamp(.9rem,1.4vw,1.05rem);line-height:1.85;letter-spacing:.025em;margin:0 0 .85rem}
+.miku-quote,.miku-block blockquote{margin:1.1rem 0 0;padding:.05rem 0 .05rem 1rem;border-left:1px solid #a38d65}
+.miku-quote cite{font-size:.78rem;color:#d6c7a9;font-style:normal}
+.miku-block .miku-caption{font-size:.76rem;color:#d6c7a9;margin:0 0 .85rem}
+.miku-qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(16px,4vw,38px)}
+.miku-qa>div{border-top:1px solid #35322e;padding:.95rem 0 .15rem}
+.miku-qa h3{font-size:1rem;line-height:1.5;color:#f0e8d9;margin:0 0 .36rem}
+.miku-review-only{max-width:48rem}
+.miku-preview-band{background:#28221a;color:#fff2d7;text-align:center;padding:.55rem .85rem;font:600 .78rem/1.5 sans-serif}
+@media(max-width:675px){.miku-qa{grid-template-columns:minmax(0,1fr)}}
