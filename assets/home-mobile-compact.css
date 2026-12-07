@@ -1,0 +1,122 @@
+/* ALOPEX homepage only: compact navigation and content rhythm on phones. */
+.mob-only{display:none}
+@media (max-width:760px){
+  :root{--mob-gutter:clamp(16px,5vw,27px);--mob-line:#a4bfe33b;--mob-ink:#eff2f8;--mob-warm:#e7c79a}
+  html{scroll-padding-top:64px}
+  main#top :is(section[id],#filmservice,#web,#business){scroll-margin-top:8px}
+  body>header{height:62px!important;padding:0 var(--mob-gutter);background:#060c17f2}
+  body>header .brand{gap:7px}
+  body>header .brand img{width:36px;height:44px}
+  body>header .brand-type strong{font-size:19px;letter-spacing:.18em}
+  body>header .brand-type span{margin-top:5px;font-size:8px;letter-spacing:.36em}
+  body>header .menu-btn{width:44px;height:44px;border-color:#a4bfe34d}
+  main#top .wrap{width:calc(100% - var(--mob-gutter)*2)}
+  main#top .hero{min-height:0;padding-bottom:26px}
+  main#top .hero-main{padding-top:99px;padding-bottom:22px}
+  main#top .hero-photo{height:475px;opacity:.52}
+  main#top .hero-mark{width:clamp(68px,23vw,132px);top:92px;right:8%;opacity:.24}
+  main#top .hero-label{margin-bottom:19px;font-size:8px;line-height:1.3;letter-spacing:.19em}
+  main#top .hero-label:before{width:22px;flex-shrink:0}
+  main#top .hero-wordmark{font-size:clamp(46px,13vw,85px);margin-bottom:7px;letter-spacing:.05em}
+  main#top .hero-sub{font-size:clamp(11px,3.2vw,17px);letter-spacing:.28em}
+  main#top .hero-rule{width:80px;margin:20px 0 13px}
+  main#top .hero-jp{font-size:clamp(18px,5.4vw,28px);line-height:1.55;letter-spacing:.055em}
+  main#top .hero-lower,main#top .mobile-swipe{display:none}
+  .mob-hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:19px;max-width:480px}
+  .mob-hero-actions a,.mob-service-link{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:8px 11px;border:1px solid var(--mob-line);border-radius:5px;color:var(--mob-ink);font-weight:550;font-size:clamp(12px,3.5vw,15px);line-height:1.35;background:#0b1932c9}
+  .mob-hero-actions a span[aria-hidden],.mob-service-link>span[aria-hidden]{font-size:15px;color:var(--mob-warm)}
+  .mob-hero-actions .mob-primary{grid-column:1/-1;min-height:48px;padding:8px 14px;color:#101626;background:#ead1a9;border-color:#ead1a9;font-size:15px}
+  .mob-hero-actions .mob-primary span[aria-hidden]{color:#10203a;font-size:18px}
+  .mob-hero-actions a:focus-visible,.mob-service-link:focus-visible{outline:2px solid #ffe0a6;outline-offset:3px}
+  main#top .business-panel{padding:0 var(--mob-gutter);margin:0}
+  main#top .business-title{padding:0;margin:0 0 8px;font-size:8px;letter-spacing:.13em}
+  main#top .business-grid{width:100%;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;overflow:visible;scroll-snap-type:none}
+  main#top .business-card{min-height:81px;border-radius:5px}
+  main#top .bc-inner{min-height:81px;padding:8px 6px 7px;justify-content:center;gap:3px}
+  main#top .bc-top .svgicon{height:18px;width:18px}
+  main#top .bc-top span,main#top .bc-en,main#top .bc-bottom,main#top .bc-num{display:none}
+  main#top .bc-name{font:550 clamp(10px,2.9vw,14px)/1.3 var(--font-en),sans-serif;letter-spacing:0;margin:0}
+  main#top .statement{padding:30px 0 32px}
+  main#top .statement-inner{gap:10px}
+  main#top .statement h2{margin:7px 0;font-size:clamp(23px,6vw,33px);line-height:1.45}
+  main#top .statement p,main#top .film-intro{font-size:13px;line-height:1.7}
+  main#top .statement-brand{margin-top:11px;line-height:1.4}
+  main#top .section{padding:35px 0 40px}
+  main#top .section-header{margin-bottom:15px}
+  main#top .section-header h2,#youtube .yt-intro h2,main#top .casting-layout h2,main#top #contact h2{font-size:clamp(25px,6.6vw,36px);line-height:1.3}
+  main#top .film-intro{margin-top:8px}
+  main#top .film-playlist-intro{gap:9px}
+  main#top .film-playlist-link{min-height:44px;max-width:100%;margin-top:4px}
+  main#top #films .film-grid{gap:12px 9px}
+  main#top #films .integrated-film-card .film-title{font-size:13px;line-height:1.43;margin-top:5px}
+  main#top #films .integrated-film-card .film-caption{font-size:10px}
+  main#top #films .film-link-flag{display:none}
+  main#top #youtube .yt-shell{width:calc(100% - var(--mob-gutter)*2);padding:35px 0 38px}
+  main#top #youtube .yt-intro{margin-bottom:14px}
+  main#top #youtube .yt-intro p{margin-top:7px;font-size:13px;line-height:1.65}
+  main#top #youtube .yt-feature{margin-bottom:0}
+  main#top #youtube :is(.yt-collection-kicker,.yt-grid,.yt-future){display:none} /* same program remains accessible via featured card */
+  main#top #talent .service-block{gap:10px;padding:22px 0}
+  main#top #talent .service-block:first-child{padding-top:0}
+  main#top #talent .service-block h3{font-size:clamp(22px,6vw,33px);line-height:1.35;margin:7px 0}
+  main#top #talent .service-block h3 br{display:none}
+  main#top #talent .service-block p{font-size:13px;line-height:1.7;margin:0 0 8px}
+  main#top #talent .service-block p.fine{display:none} /* inquiry remains in direct contact below */
+  main#top #talent .service-visual{display:none}
+  main#top #talent .small-pills{display:flex;gap:2px 0;margin:5px 0 11px;line-height:1.45}
+  main#top #talent .small-pills span{padding:0;border:0;border-radius:0;background:none;font-size:10.5px;letter-spacing:.02em;color:#c0cee4}
+  main#top #talent .small-pills span+span:before{content:"｜";margin:0 4px;color:#a69c89}
+  main#top .mob-service-link{max-width:430px}
+  main#top .mob-trailer{display:grid;grid-template-columns:52px minmax(0,1fr) auto;padding:5px 11px 5px 5px}
+  .mob-trailer img{width:52px;height:42px;object-fit:cover;object-position:center 35%;border-radius:3px;background:#131e2d}
+  .mob-trailer strong,.mob-trailer small{display:block}
+  .mob-trailer small{font-size:10px;font-weight:400;color:#c0cee4;margin-top:3px}
+  main#top #talent .webflow{display:none} /* full service page linked above; process below */
+  main#top #talent .wrap>div:last-child>.eyebrow{display:none}
+  main#top #artists .alopex-approval-note,main#top #artists .roster-note{display:none}
+  main#top #artists .roster-grid{gap:9px}
+  main#top #artists .roster-art-photo{height:auto;aspect-ratio:4/4.45;min-height:0}
+  main#top #artists .roster-person-name{font-size:clamp(14px,4.4vw,21px);left:8px;bottom:10px}
+  main#top #artists .roster-no{font-size:8px;left:7px;top:7px}
+  main#top #artists .roster-meta{padding:7px 8px}
+  main#top #artists .roster-meta span{font-size:9px;letter-spacing:.03em}
+  main#top #approach .process-grid{gap:7px}
+  main#top #approach .process-item{padding:10px 12px;min-height:0}
+  main#top #approach .process-rule{margin:4px 0}
+  main#top #approach .process-item h3,main#top #approach .process-item p{margin:3px 0}
+  main#top #approach .process-item p{font-size:12px;line-height:1.6}
+  main#top #casting,main#top #contact{padding:32px 0 38px}
+  main#top #casting .casting-layout{gap:13px}
+  main#top #casting .casting-panel{padding:13px 12px}
+  main#top #casting .casting-fields{display:none}
+  main#top #casting .casting-link{min-height:44px;display:inline-flex;align-items:center}
+  main#top #contact .ap-contact-panel{display:none} /* this form is already disabled; active email remains */
+  main#top #contact .ap-contact-direct{margin-top:14px;padding:15px 12px}
+  main#top #contact .ap-contact-direct a{min-height:44px;display:flex;align-items:center;overflow-wrap:anywhere;font-size:clamp(13px,4vw,18px)}
+}
+@media (max-width:760px){
+  main#top #talent .service-block:first-child h3 br{display:initial}
+  main#top #talent .small-pills{column-gap:11px;row-gap:4px}
+  main#top #talent .small-pills span+span:before{content:none}
+  main#top #talent .small-pills span:before{content:"·";margin-right:4px;color:var(--mob-warm)}
+}
+/* Mobile typography V2. Leave reading text and control dimensions alone. */
+@media (max-width:760px){
+  main#top{--mobile-display:"Hiragino Sans","Noto Sans CJK JP","Yu Gothic",Meiryo,sans-serif}
+  main#top .hero-jp{font-family:var(--mobile-display);font-weight:300;line-height:1.58;letter-spacing:.065em}
+  main#top :is(.statement h2,.section-header h2,#youtube .yt-intro h2,#talent .service-block h3,#casting h2,#contact h2){
+    font-family:var(--mobile-display);font-weight:300;line-height:1.42;letter-spacing:.055em;
+  }
+  main#top :is(.eyebrow,#youtube .yt-kicker,.business-title,.hero-label){font-weight:400;letter-spacing:.19em}
+  main#top .hero-sub{font-weight:300}
+  main#top .bc-name{font-weight:450}
+  main#top #artists .roster-person-name{font-family:var(--mobile-display);font-weight:400;letter-spacing:.045em}
+  main#top .mob-hero-actions a,main#top .mob-service-link,main#top .mob-trailer strong{font-weight:500}
+}
+/* Mobile typography V3: Mincho for the story; sans for reading and action. */
+@media (max-width:760px){
+  main#top{--mobile-mincho:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP",serif}
+  main#top .hero-jp,main#top :is(.statement h2,.section-header h2,#youtube .yt-intro h2,#talent .service-block h3,#casting h2,#contact h2){
+    font-family:var(--mobile-mincho);font-weight:400;line-height:1.48;letter-spacing:.045em;
+  }
+}
