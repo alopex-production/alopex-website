@@ -161,10 +161,52 @@
     }
   ]
 }</script>
+<style>
+/* D02-VIDEO-WORKS-001: scoped to the new portfolio. */
+.vw{background:radial-gradient(ellipse at 88% 0%,#18365580,transparent 51%),#080f1e;border-block:1px solid var(--line)}
+.vw .sectionhead{margin-bottom:26px}
+.vw .sectionhead h2{margin:0 0 14px}
+.vw .sectionhead h2 small{display:block;font:500 11px/1.4 'DM Sans',sans-serif;color:var(--gold);letter-spacing:.26em;margin-top:7px}
+.vw .sectionhead p{max-width:700px;margin:0 0 6px;line-height:1.85}
+.vw-jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 clamp(25px,4vw,44px)}
+.vw-jump a{display:flex;flex-direction:column;gap:4px;position:relative;padding:12px 28px 12px 14px;background:#102038;border:1px solid var(--line);text-decoration:none;color:var(--text);line-height:1.4;min-width:0}
+.vw-jump a:hover,.vw-jump a:focus-visible{border-color:var(--blue);background:#1a2f4c}
+.vw-jump small,.vw-tag{color:var(--blue);font:600 10px/1.4 'DM Sans',sans-serif;letter-spacing:.13em}
+.vw-jump a span{position:absolute;right:10px;top:50%;translate:0 -50%;color:var(--gold)}
+.vw-group,#video-works{scroll-margin-top:90px}
+.vw-group+.vw-group{margin-top:clamp(32px,6vw,68px)}
+.vw-grouphead{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;padding:0 0 9px;margin:0 0 14px;border-bottom:1px solid var(--line)}
+.vw-grouphead h3{font:500 clamp(21px,3.2vw,31px)/1.4 'Noto Serif JP',serif;margin:0}
+.vw-grouphead .vw-tag{color:var(--gold)}
+.vw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.vw-card{min-width:0;padding:clamp(13px,2.4vw,23px);background:linear-gradient(145deg,#10213a,#091426);border:1px solid var(--line)}
+.vw-card h4{font:500 clamp(18px,2.3vw,24px)/1.52 'Noto Serif JP',serif;margin:4px 0 6px;overflow-wrap:anywhere}
+.vw-meta{color:var(--muted);font-size:12px;margin:0;line-height:1.6}
+.vw-card dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin:6px 0 0;font-size:12px;line-height:1.7;color:var(--muted)}
+.vw-card dt{color:var(--text)}.vw-card dd{margin:0;overflow-wrap:anywhere}
+.vw-media{display:block;color:var(--text);text-decoration:none;border:1px solid var(--line);background:#0a1425;min-width:0}
+.vw-media:hover,.vw-media:focus-visible{border-color:var(--blue);background:#172944}
+.vw-media:focus-visible,.vw-jump a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.vw-media-list{list-style:none;padding:0;margin:13px 0 0;display:grid;gap:7px}
+.vw-media-list .vw-media{display:grid;grid-template-columns:minmax(75px,29%) minmax(0,1fr);align-items:center}
+.vw-media-list .vw-frame{margin:6px}
+.vw-card>.vw-media{margin-top:13px;display:grid;grid-template-columns:minmax(98px,40%) minmax(0,1fr);align-items:center}
+.vw-card>.vw-media .vw-frame{margin:7px}
+.vw-card[data-vertical]>.vw-media{grid-template-columns:minmax(75px,24%) minmax(0,1fr)}
+.vw-frame{display:grid;place-items:center;aspect-ratio:16/9;background:#060d18;overflow:hidden}
+.vw-frame img{display:block;width:100%;height:100%;object-fit:contain;min-height:0}
+.vw-card[data-vertical] .vw-frame{aspect-ratio:9/16}
+.vw-media[data-no-image]{grid-template-columns:minmax(0,1fr)!important}
+.vw-copy{display:flex;flex-direction:column;gap:4px;justify-content:center;padding:8px 10px;min-width:0;line-height:1.4;overflow-wrap:anywhere}
+.vw-copy b{font-size:12px;font-weight:500}
+.vw-copy small{font-size:11px;color:var(--blue)}
+.vw-anchor-actions{margin:18px 0 0}
+@media(max-width:680px){.vw .sectionhead{margin-bottom:18px}.vw-grid{grid-template-columns:1fr;gap:9px}.vw-card{padding:13px}.vw-jump{gap:5px}.vw-jump a{padding:9px 6px;font-size:11px;min-height:52px;justify-content:center}.vw-jump small{font-size:8px;letter-spacing:.04em}.vw-jump a span{display:none}.vw-media-list .vw-media{grid-template-columns:minmax(76px,27%) minmax(0,1fr)}.vw-grouphead{margin-bottom:10px}.vw-card[data-vertical]>.vw-media{grid-template-columns:minmax(70px,21%) minmax(0,1fr)}}
+</style>
 </head><body>
-<header class="nav"><a href="/#top" class="identity">ALOPEX <small>production</small></a><nav class="navlinks" aria-label="ページ内ナビ"><a href="#featured">FEATURED</a><a href="#philosophy">PHILOSOPHY</a><a href="#services">SERVICES</a><a href="#creative">CAST & MUSIC</a><a href="#showcase">GENRES</a><a href="#workflow">PROCESS</a><a href="/#films">FILMS</a><a href="#inquiry" class="navcta">制作を相談する ↗</a></nav></header>
+<header class="nav"><a href="/#top" class="identity">ALOPEX <small>production</small></a><nav class="navlinks" aria-label="ページ内ナビ"><a href="#featured">FEATURED</a><a href="#philosophy">PHILOSOPHY</a><a href="#services">SERVICES</a><a href="#creative">CAST & MUSIC</a><a href="#showcase">GENRES</a><a href="#video-works">WORKS</a><a href="#workflow">PROCESS</a><a href="/#films">FILMS</a><a href="#inquiry" class="navcta">制作を相談する ↗</a></nav></header>
 <main>
-<section class="hero" id="top"><div class="wrap"><div class="hero-grid"><div><div class="eyebrow"><i></i>ALOPEX / FILM & VISUAL PRODUCTION</div><h1><span class="hero-title-line">映画をつくる感性で、</span><span class="hero-title-line"><em>あなたの物語</em>を映像に。</span></h1><p class="hero-lead">企業の想いも、誰かの人生も、まだ言葉にならない感情も。<br>その一つひとつに向き合い、映像として描いていきます。<br>企画・演出・撮影・編集、出演者やオリジナル音楽のご相談まで。</p><div class="hero-actions"><a class="btn primary" href="#featured">映画作品を見る <span>↘</span></a><a class="btn" href="#inquiry">制作を相談する <span>↗</span></a></div></div><div class="hero-art"><img src="alopex-logo.png" alt="ALOPEX production 公式キツネロゴ" decoding="async"></div></div><div class="hero-meta"><span>FROM THE FIRST IDEA TO THE FINAL FRAME.</span><span>SCROLL TO EXPLORE ↓</span></div></div></section>
+<section class="hero" id="top"><div class="wrap"><div class="hero-grid"><div><div class="eyebrow"><i></i>ALOPEX / FILM & VISUAL PRODUCTION</div><h1><span class="hero-title-line">映画をつくる感性で、</span><span class="hero-title-line"><em>あなたの物語</em>を映像に。</span></h1><p class="hero-lead">企業の想いも、誰かの人生も、まだ言葉にならない感情も。<br>その一つひとつに向き合い、映像として描いていきます。<br>企画・演出・撮影・編集、出演者やオリジナル音楽のご相談まで。</p><div class="hero-actions"><a class="btn primary" href="#featured">映画作品を見る <span>↘</span></a><a class="btn" href="#video-works">映像制作実績を見る <span>↘</span></a><a class="btn" href="#inquiry">制作を相談する <span>↗</span></a></div></div><div class="hero-art"><img src="alopex-logo.png" alt="ALOPEX production 公式キツネロゴ" decoding="async"></div></div><div class="hero-meta"><span>FROM THE FIRST IDEA TO THE FINAL FRAME.</span><span>SCROLL TO EXPLORE ↓</span></div></div></section>
 <div class="strip"><div class="wrap"><span>CONCEPT / 企画・構成</span><span>PRODUCTION / 撮影</span><span>CASTING / 出演者提案</span><span>MUSIC / オリジナル楽曲</span><span>POST / 編集・仕上げ</span><span>DELIVERY / 納品</span></div></div>
 <section class="section v23-featured" id="featured"><div class="wrap">
 <div class="v23-section-kicker">01 / FEATURED WORKS</div><div class="v23-featured-head"><h2>映画から始まる、<br>映像の物語。</h2><p>まずはALOPEXの映画の世界へ。公式サイトの作品一覧から、物語を描く表現をご覧ください。企業・店舗PRや対談など、映像制作のご相談も承ります。</p></div>
@@ -181,6 +223,26 @@
 </div>
 <p class="v23-disclaimer">各カードから公式サイトの映画作品一覧へ進めます。映画作品と、企業向けの受託制作は区別してご案内しています。</p>
 <a class="btn" href="#showcase">映像の制作ジャンルを見る <span>↘</span></a>
+</div></section>
+<section class="section vw" id="video-works" aria-labelledby="video-works-title"><div class="wrap">
+<div class="sectionhead"><div class="eyebrow">SELECTED VIDEO PROJECTS</div><div>
+<h2 id="video-works-title">映像制作実績<small>WORKS</small></h2>
+<p>ALOPEX productionでは、教育番組・バラエティ番組・企業PRなど、幅広いジャンルの映像制作を手がけています。</p>
+<p>企画・ディレクションから撮影・編集まで、作品の目的や魅力に合わせた映像表現を追求しています。</p>
+<p>以下では、これまでに手がけた制作実績の一部をご紹介します。</p>
+</div></div>
+<nav class="vw-jump" aria-label="映像制作実績のカテゴリー"><a href="#vw-educational"><strong>教育番組系</strong><small>EDUCATIONAL</small><span aria-hidden="true">↓</span></a><a href="#vw-entertainment"><strong>バラエティ・番組系</strong><small>ENTERTAINMENT</small><span aria-hidden="true">↓</span></a><a href="#vw-promotional"><strong>PR系</strong><small>PROMOTIONAL</small><span aria-hidden="true">↓</span></a></nav>
+<section class="vw-group" id="vw-educational" aria-labelledby="vw-educational-title"><div class="vw-grouphead"><h3 id="vw-educational-title">教育番組系</h3><span class="vw-tag">EDUCATIONAL</span></div><div class="vw-grid">
+<article class="vw-card"><span class="vw-tag">2026 / YOUTUBE</span><h4>須磨学園・須磨学園夙川 関連映像</h4><p class="vw-meta">教育・学校関連映像</p><dl><dt>制作依頼元</dt><dd>育星塾PRIME</dd><dt>取材対象</dt><dd>須磨学園中学校・夙川中学校</dd></dl><ul class="vw-media-list"><li><a class="vw-media" href="https://youtu.be/Mky4qq7owsQ" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/Mky4qq7owsQ/mqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>【須磨学園中学】2026年度入試を徹底解説！合格に向けた最新情報と対策</b><small>YouTubeで見る <span aria-hidden="true">↗</span></small></span></a></li><li><a class="vw-media" href="https://youtu.be/vPkWTwGTTQw" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/vPkWTwGTTQw/mqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>【須磨学園夙川中学校】2027年度入試最前線！教育改革と入試の最新情報</b><small>YouTubeで見る <span aria-hidden="true">↗</span></small></span></a></li><li><a class="vw-media" href="https://youtu.be/vZMnlUqIWi8" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/vZMnlUqIWi8/mqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>【須磨学園×夙川】入試作問者が語る算数から見えるこれからの教育｜教育対談　学校が求める算数力とは？</b><small>YouTubeで見る <span aria-hidden="true">↗</span></small></span></a></li></ul></article>
+<article class="vw-card"><span class="vw-tag">2026 / YOUTUBE</span><h4>白陵中学校・岡山白陵中学校 関連映像</h4><p class="vw-meta">教育・学校関連映像</p><dl><dt>制作依頼元</dt><dd>育星塾PRIME</dd><dt>取材対象</dt><dd>白陵中学校・岡山白陵中学校</dd></dl><ul class="vw-media-list"><li><a class="vw-media" href="https://youtu.be/gzd5oTw_nH0" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/gzd5oTw_nH0/mqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>【白陵中学・岡山白陵中学合格最前線】超大作／今年度最後の入試説明会がここに！合格するための秘訣は。学校の魅力がたっぷり詰まってます。白陵中学・岡山白陵中学を目指す方必見です。</b><small>YouTubeで見る <span aria-hidden="true">↗</span></small></span></a></li></ul></article></div></section>
+<section class="vw-group" id="vw-entertainment" aria-labelledby="vw-entertainment-title"><div class="vw-grouphead"><h3 id="vw-entertainment-title">バラエティ・番組系</h3><span class="vw-tag">ENTERTAINMENT</span></div><div class="vw-grid">
+<article class="vw-card"><span class="vw-tag">YOUTUBE / PLAYLIST</span><h4>あなたのコト歌ってもイイですか</h4><p class="vw-meta">音楽・トーク番組</p><dl><dt>制作担当</dt><dd>撮影・編集・ディレクション全般</dd></dl><a class="vw-media" href="https://www.youtube.com/playlist?list=PLCBhj4VJX0zWwHovQfHSIXY4CM4bjkq5y" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/yn6TjWBNJo0/mqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>番組再生リスト</b><small>YouTubeで見る <span aria-hidden="true">↗</span></small></span></a></article>
+<article class="vw-card"><span class="vw-tag">YOUTUBE / PLAYLIST</span><h4>イマだから話せるコト</h4><p class="vw-meta">トーク番組</p><dl><dt>制作担当</dt><dd>撮影・編集・ディレクション全般</dd></dl><a class="vw-media" href="https://www.youtube.com/playlist?list=PLhreUKnMm95HSdsdndqThPPk4ZnCWHDgg" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/wNnqoVNw31o/mqdefault.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>番組再生リスト</b><small>YouTubeで見る <span aria-hidden="true">↗</span></small></span></a></article>
+<article class="vw-card" data-vertical><span class="vw-tag">TIKTOK</span><h4>ASGジュニオール</h4><p class="vw-meta">スポーツ番組</p><dl><dt>制作担当</dt><dd>制作全般</dd></dl><a class="vw-media" href="https://vt.tiktok.com/ZSG6rAC3N/" target="_blank" rel="noopener noreferrer" data-no-image><span class="vw-copy"><b>番組動画</b><small>TikTokで見る <span aria-hidden="true">↗</span></small></span></a></article>
+<article class="vw-card" data-vertical><span class="vw-tag">INSTAGRAM / REELS</span><h4>やさしい男ひなた</h4><p class="vw-meta">相談系動画</p><dl><dt>制作担当</dt><dd>制作全般</dd></dl><a class="vw-media" href="https://www.instagram.com/reel/DgzjrmnTgDJ/" target="_blank" rel="noopener noreferrer" data-no-image><span class="vw-copy"><b>リール動画</b><small>Instagramで見る <span aria-hidden="true">↗</span></small></span></a></article></div></section>
+<section class="vw-group" id="vw-promotional" aria-labelledby="vw-promotional-title"><div class="vw-grouphead"><h3 id="vw-promotional-title">PR系</h3><span class="vw-tag">PROMOTIONAL</span></div><div class="vw-grid">
+<article class="vw-card" data-vertical><span class="vw-tag">INSTAGRAM / REELS</span><h4>Rjb ネイルサロンPR</h4><p class="vw-meta">美容・ネイルサロンPR</p><dl><dt>クライアント</dt><dd>Rjb</dd><dt>制作担当</dt><dd>制作全般</dd></dl><a class="vw-media" href="https://www.instagram.com/reel/Df5vF5kTprd/" target="_blank" rel="noopener noreferrer" data-no-image><span class="vw-copy"><b>PR動画</b><small>Instagramで見る <span aria-hidden="true">↗</span></small></span></a></article>
+<article class="vw-card" data-vertical><span class="vw-tag">YOUTUBE / SHORTS</span><h4>アカシカハウス 不動産PR</h4><p class="vw-meta">住宅・不動産PR</p><dl><dt>クライアント</dt><dd>アカシカハウス</dd><dt>制作担当</dt><dd>制作全般</dd></dl><a class="vw-media" href="https://www.youtube.com/shorts/sCzgEvryNMw" target="_blank" rel="noopener noreferrer"><span class="vw-frame"><img src="https://i.ytimg.com/vi/sCzgEvryNMw/oar2.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="vw-copy"><b>PR動画</b><small>YouTube Shortsで見る <span aria-hidden="true">↗</span></small></span></a></article></div></section>
 </div></section>
 <section class="section v23-philosophy" id="philosophy"><div class="wrap">
 <div class="v23-section-kicker">02 / OUR PHILOSOPHY</div><div class="v23-philosophy-layout"><div><h2>映像に必要なのは、<br>技術だけではない。</h2><p>私たちが大切にしているのは、映像の向こう側にいる人の存在です。</p><p>伝えたい想いは何か。誰に届けたいのか。見終えたあと、何が心に残るのか。</p><p>その問いから企画を始め、構成、演出、撮影、編集へとつなげていきます。映画にも、広告にも、SNS動画にも。一つひとつの映像に、その作品だけの理由があると考えています。</p></div>
